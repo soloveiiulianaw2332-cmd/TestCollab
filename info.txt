@@ -1,0 +1,2 @@
+Acest fișier a fost creat de elevul B.
+Proiectul TestCollab demonstrează lucrul colaborativ în Git.
