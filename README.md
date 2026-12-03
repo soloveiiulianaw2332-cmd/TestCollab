@@ -1,2 +1,8 @@
-# TestCollab
-Proiect de colaborare în Git – Fișa nr. 8
+# \#TestCollab
+
+
+
+
+
+Acesta este un proiect de test pentru a exersa colaborarea in Git.
+
